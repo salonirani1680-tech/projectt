@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>An Evening with Mara Voss — Fernwood Books</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="spine" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="store-mark">Fernwood Books</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#book">The Book</a>
+      <a href="#schedule">The Evening</a>
+      <a href="#rsvp">RSVP</a>
+      <a href="#visit">Visit</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <p class="hero-kicker">Fernwood Reading Series, no. 14</p>
+      <h1 class="hero-title">An Evening<br>with Mara Voss</h1>
+      <p class="hero-sub">A reading and signing for her new collection, <em>Low&nbsp;Tide&nbsp;Almanac</em> — thirty poems written across four winters on the Maine coast.</p>
+
+      <dl class="hero-facts">
+        <div>
+          <dt>Date</dt>
+          <dd>Thursday, October 8</dd>
+        </div>
+        <div>
+          <dt>Time</dt>
+          <dd>7:00 pm, doors at 6:30</dd>
+        </div>
+        <div>
+          <dt>Where</dt>
+          <dd>Fernwood Books, main room</dd>
+        </div>
+        <div>
+          <dt>Cost</dt>
+          <dd>Free — seats are limited</dd>
+        </div>
+      </dl>
+
+      <a href="#rsvp" class="btn btn-primary">Reserve a seat</a>
+    </div>
+  </section>
+
+  <section class="section" id="book">
+    <div class="wrap book-grid">
+      <div class="book-cover" aria-hidden="true">
+        <div class="book-cover-inner">
+          <span class="book-cover-title">Low Tide<br>Almanac</span>
+          <span class="book-cover-author">Mara Voss</span>
+        </div>
+      </div>
+      <div class="book-copy">
+        <h2>About the book</h2>
+        <p><em>Low Tide Almanac</em> follows the pull of a single stretch of shoreline through a year of departures — a father's illness, a marriage's quiet end, a daughter learning to read the water on her own. Voss writes in short, salt-worn lines that leave room for what isn't said.</p>
+        <p>Published this month by Harrow & Finch Press, it is her third collection and her first since relocating from Portland, Oregon, to midcoast Maine in 2022.</p>
+
+        <h3>About Mara Voss</h3>
+        <p>Mara Voss teaches poetry at a community college and has spent the last decade splitting her time between classrooms and fishing towns. Her earlier books, <em>Ballast</em> and <em>Dry Dock</em>, were finalists for the Ridgeline Prize. This is her first Fernwood event.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-shaded" id="schedule">
+    <div class="wrap">
+      <h2>How the evening runs</h2>
+      <ol class="schedule">
+        <li>
+          <span class="schedule-time">6:30</span>
+          <div>
+            <h3>Doors &amp; browsing</h3>
+            <p>The shop stays open. Coffee and cider from Redwing Roasters at the front table.</p>
+          </div>
+        </li>
+        <li>
+          <span class="schedule-time">7:00</span>
+          <div>
+            <h3>Introduction</h3>
+            <p>A short welcome from Fernwood's owner, then Mara takes the floor.</p>
+          </div>
+        </li>
+        <li>
+          <span class="schedule-time">7:10</span>
+          <div>
+            <h3>Reading</h3>
+            <p>About thirty minutes, drawn from all three sections of <em>Low Tide Almanac</em>.</p>
+          </div>
+        </li>
+        <li>
+          <span class="schedule-time">7:45</span>
+          <div>
+            <h3>Conversation &amp; questions</h3>
+            <p>Open floor — bring a question about the work, the coast, or the writing life.</p>
+          </div>
+        </li>
+        <li>
+          <span class="schedule-time">8:15</span>
+          <div>
+            <h3>Signing</h3>
+            <p>Books available at the register. Bring an old copy from home if you'd like it signed too.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="rsvp">
+    <div class="wrap rsvp-grid">
+      <div class="rsvp-intro">
+        <h2>Reserve a seat</h2>
+        <p>The main room holds forty chairs. Reservations aren't required but help us set out enough seating — and let us know if you'd like a copy held at the register.</p>
+      </div>
+
+      <form id="rsvp-form" class="rsvp-form" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+          <p class="field-error" id="name-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+          <p class="field-error" id="email-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="guests">Number attending</label>
+          <select id="guests" name="guests">
+            <option value="1">Just me</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+          </select>
+        </div>
+
+        <div class="field field-checkbox">
+          <input type="checkbox" id="hold-book" name="hold-book">
+          <label for="hold-book">Hold a copy of <em>Low Tide Almanac</em> for me at the register</label>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Confirm my seat</button>
+
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="section section-shaded" id="visit">
+    <div class="wrap visit-grid">
+      <div>
+        <h2>Visit Fernwood</h2>
+        <address>
+          118 Harbor Street<br>
+          Fernwood, ME 04530
+        </address>
+        <p class="visit-hours">
+          Mon–Sat, 10am–7pm<br>
+          Sunday, 11am–5pm
+        </p>
+        <p>Street parking on Harbor Street; the town lot on Bridge Street is free after 6pm.</p>
+      </div>
+      <div class="map-block" aria-hidden="true">
+        <span>Harbor Street</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>Fernwood Books — independently owned since 1994.</p>
+    <p>118 Harbor Street, Fernwood, ME · (207) 555-0148</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
